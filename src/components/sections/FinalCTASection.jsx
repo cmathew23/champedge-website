@@ -1,9 +1,6 @@
 const primaryBtn =
   "type-btn inline-flex items-center justify-center rounded-lg bg-orange-500 px-8 py-3 text-white transition-colors hover:bg-orange-600";
 
-const outlineBtn =
-  "type-btn inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-8 py-3 text-slate-900 transition-colors hover:border-slate-400 hover:bg-slate-50";
-
 export default function FinalCTASection() {
   return (
     <section id="contact" className="section-y bg-white">
@@ -20,12 +17,6 @@ export default function FinalCTASection() {
             <a
               href="/contact"
               className={`${primaryBtn} w-full shrink-0 sm:w-auto`}
-            >
-              Request Demo
-            </a>
-            <a
-              href="/contact"
-              className={`${outlineBtn} w-full shrink-0 sm:w-auto`}
             >
               Contact ChampEdge
             </a>

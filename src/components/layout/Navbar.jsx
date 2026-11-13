@@ -2,7 +2,7 @@ import champedgeWordmark from "../../assets/branding/champedge-wordmark.png";
 import { useLocation } from "react-router-dom";
 
 const primaryBtn =
-  "type-btn inline-flex items-center justify-center rounded-lg bg-orange-500 px-5 py-2 text-white transition-colors hover:bg-orange-600";
+  "type-btn items-center justify-center rounded-lg bg-orange-500 px-5 py-2 text-white transition-colors hover:bg-orange-600";
 
 export default function Navbar() {
   const { pathname } = useLocation();
@@ -22,7 +22,7 @@ export default function Navbar() {
                 className="h-10 w-auto object-contain md:h-12 lg:h-14"
               />
             </a>
-            <a href="/contact" className={`${primaryBtn} md:hidden`}>
+            <a href="/contact" className={`${primaryBtn} inline-flex md:hidden`}>
               Request Demo
             </a>
           </div>

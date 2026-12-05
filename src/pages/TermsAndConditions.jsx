@@ -3,54 +3,94 @@ import Footer from "../components/layout/Footer.jsx";
 
 const sections = [
   {
-    title: "Acceptance of Terms",
+    title: "1. Acceptance of Terms",
     content:
-      "By accessing or using the Champedge website or Peakflow platform, you agree to these Terms & Conditions. If you do not agree, please discontinue use of the services.",
+      "These Terms govern use of the ChampEdge website (https://champedge.ai), the PeakFlow web application (https://app.champedge.ai), future mobile applications where available, and associated services operated by ChampEdge Technologies Private Limited (\"ChampEdge\", \"we\", \"our\" or \"us\"). By registering, expressly accepting these Terms or contracting for services, you agree to the applicable Terms. If you do not agree, do not register for or use the relevant services.",
   },
   {
-    title: "About Peakflow",
+    title: "2. About PeakFlow",
     content:
-      "Peakflow is a platform for athlete planning, performance context, and workflow coordination across academies, coaches, and authorized team staff.",
+      "PeakFlow supports athlete profiling, personalised skills training, nutrition, strength and conditioning, training and performance monitoring, movement and video analysis, wearable integration, AI-assisted recommendations and coach-athlete communication. Features vary by sport, user role, subscription and third-party availability.",
   },
   {
-    title: "User Responsibilities",
+    title: "3. Eligibility and User Accounts",
     content:
-      "Users are responsible for maintaining accurate information, protecting account credentials, and using the platform in a lawful and professional manner.",
+      "Persons entering into an agreement must be legally competent to contract. Users under 18 may access eligible services through appropriate parental or legal guardian authorisation and supervision, subject to applicable restrictions. Users must provide accurate information, protect credentials, use authorised accounts and report suspected unauthorised access. Academies and coaches must have permission to submit athlete information.",
   },
   {
-    title: "Academy and Coach Use",
+    title: "4. Artificial Intelligence and Recommendations",
     content:
-      "Academies and coaches are responsible for configuring workflows, reviewing plans, and ensuring platform use aligns with their internal policies and athlete development practices.",
+      "AI and computer vision assist training plans, analysis and recommendations. Outputs may be inaccurate, incomplete or unsuitable for individual circumstances. Users and qualified professionals must exercise independent judgement and review recommendations before implementation where supervision is required. PeakFlow does not guarantee the accuracy of all automated outputs.",
   },
   {
-    title: "AI-Assisted Planning",
+    title: "5. Health, Fitness and Medical Disclaimer",
     content:
-      "Peakflow may assist with training planning, but final coaching decisions remain the responsibility of qualified coaches, academies, or authorized users.",
+      "PeakFlow is a sports performance and general wellness platform, not a medical device, diagnostic service, emergency system or substitute for medical advice. Exercise, nutrition, recovery and wearable insights should be assessed by appropriately qualified professionals when necessary, particularly for medical conditions, injuries, dietary restrictions or unusual measurements. Stop activities causing pain, dizziness or other concerning symptoms and seek appropriate assistance. Nothing here excludes duties imposed on ChampEdge by law.",
   },
   {
-    title: "No Medical Advice",
+    title: "6. Coach and Academy Responsibilities",
     content:
-      "Peakflow is not a medical service and does not provide diagnosis, treatment, medication, or medical advice.",
+      "Coaches and institutions remain responsible for their professional services, the suitability of training programmes, age and ability considerations, supervision and duty of care. They must protect athlete confidentiality, access information only for authorised purposes, obtain necessary permissions and avoid unauthorised disclosure. PeakFlow assists rather than replaces professional judgement.",
   },
   {
-    title: "Intellectual Property",
+    title: "7. Wearable Devices and Third-Party Integrations",
     content:
-      "All platform content, software, branding, and related materials are owned by Champedge Technologies Private Limited or its licensors, except where otherwise stated.",
+      "Users may voluntarily connect supported services. Measurement accuracy, frequency and availability depend on devices, permissions, connectivity and provider limitations. ChampEdge does not control third-party hardware or service availability. Integrations may change due to provider requirements. Users may withdraw authorisation; health information is governed by our Privacy Policy and applicable provider restrictions.",
   },
   {
-    title: "Limitation of Liability",
+    title: "8. Acceptable Use",
     content:
-      "To the maximum extent permitted by applicable law, Champedge Technologies Private Limited is not liable for indirect, incidental, special, or consequential damages arising from service use.",
+      "Users must not engage in unlawful, fraudulent or harmful activity; access accounts or information without permission; upload content without necessary rights; harass or exploit others; introduce malware; bypass security or subscription controls; unlawfully extract or distribute proprietary content; misrepresent identity or qualifications; or misuse athlete information. We may take proportionate action to protect the service and users.",
   },
   {
-    title: "Changes to Terms",
+    title: "9. Intellectual Property",
     content:
-      "We may update these Terms from time to time. Continued use of the website or platform after updates are posted constitutes acceptance of the revised Terms.",
+      "PeakFlow software, branding, designs, algorithms, documentation and original content belong to ChampEdge or its licensors. Third-party and open-source components remain subject to their licences. Users receive a limited, non-exclusive right to use the services for authorised personal, professional or institutional purposes. No ownership of platform intellectual property is transferred.",
   },
   {
-    title: "Contact Us",
+    title: "10. User Information and Uploaded Content",
     content:
-      "ChampEdge Technologies Private Limited\nIIT Madras Research Park 1F1A\nKanagam Road, Taramani\nChennai 600113\nTamil Nadu\n\nEmail: champedge.tech@gmail.com",
+      "Users retain rights they hold in information, photographs, videos and other content they submit. Users grant ChampEdge limited permission to process, store and analyse this content as necessary to deliver authorised services and comply with law. This does not authorise unrestricted publication, personal data sales or general-purpose AI training. Users must have necessary permissions for content involving others. Our Privacy Policy governs personal information.",
+  },
+  {
+    title: "11. Subscriptions, Payments and Cancellation",
+    content:
+      "For paid services, prices, applicable taxes, billing periods, entitlements, renewal and refund conditions will be disclosed before purchase. Recurring subscriptions require authorisation and compliance with applicable payment regulations. Users may cancel future renewals through the relevant subscription process or by contacting support. Refunds follow disclosed conditions and applicable law. Institutional contracts may have separate commercial terms. Statutory consumer rights remain unaffected.",
+  },
+  {
+    title: "12. Service Availability and Updates",
+    content:
+      "We take reasonable measures to maintain reliable services. Interruptions may occur due to maintenance, technical issues, connectivity, third-party availability or events beyond our reasonable control. We may improve or modify features and will communicate material changes to paid entitlements in accordance with applicable contractual and legal obligations.",
+  },
+  {
+    title: "13. Limitation of Liability",
+    content:
+      "To the extent permitted by law, ChampEdge is not liable for indirect or consequential losses caused by improper use, inaccurate user or third-party information, failure to exercise appropriate judgement, independent decisions based solely on AI outputs, or third-party outages beyond our reasonable control. We do not guarantee sporting, competition or health outcomes. Nothing excludes liability for fraud, wilful misconduct, unlawful processing or other liability that cannot legally be excluded, including applicable liability for personal injury.",
+  },
+  {
+    title: "14. Suspension and Termination",
+    content:
+      "Users may discontinue use or request account closure. ChampEdge may suspend or terminate access where reasonably necessary for material breaches, fraud, security threats, non-payment or legal requirements. Where practicable, users will receive notice and an opportunity to remedy a breach. Personal information after termination is handled under our Privacy Policy.",
+  },
+  {
+    title: "15. Privacy and Consent",
+    content:
+      "Our Privacy Policy explains personal information processing. Acceptance of these Terms does not amount to blanket consent for health data or other sensitive processing. Separate consent is required where applicable, including wearable connections, specific health data disclosures and processing of children’s information.",
+  },
+  {
+    title: "16. Governing Law and Disputes",
+    content:
+      "Indian law governs these Terms. Parties are encouraged to resolve disputes amicably. Subject to statutory rights and mandatory jurisdiction rules, disputes are subject to competent courts in Chennai, Tamil Nadu, India. Consumers retain the right to approach competent consumer commissions and other statutory authorities.",
+  },
+  {
+    title: "17. Changes to Terms",
+    content:
+      "We may amend these Terms to reflect service, technology, commercial or legal changes. Material changes will be communicated appropriately and renewed acceptance obtained where required.",
+  },
+  {
+    title: "18. Contact and Grievances",
+    content:
+      "ChampEdge Technologies Private Limited\nIIT Madras Research Park 1F1A\nKanagam Road, Taramani\nChennai 600113, Tamil Nadu, India\n\nGrievance Officer: Mathew Chacko\nDesignation: Founder & CEO\nEmail: champedge.tech@gmail.com\nPhone: +91 9400882145\nWebsite: https://champedge.ai\nPeakFlow web application: https://app.champedge.ai\n\nConsumer complaints will be acknowledged within 48 hours and addressed within one month or the applicable statutory period.",
   },
 ];
 
@@ -67,11 +107,11 @@ export default function TermsAndConditions() {
                 Terms &amp; Conditions
               </h1>
               <p className="mt-4 text-base leading-relaxed text-slate-600 md:text-lg">
-                These Terms govern access to and use of the Champedge website
-                and Peakflow platform.
+                These Terms govern access to and use of the ChampEdge website
+                and PeakFlow applications.
               </p>
               <p className="mt-3 text-sm text-slate-500">
-                Last updated: May 7, 2026
+                Last updated: December 5, 2026
               </p>
 
               <div className="mt-10 space-y-8 md:mt-12">

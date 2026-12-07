@@ -53,9 +53,34 @@ const sections = [
       "Users retain rights they hold in information, photographs, videos and other content they submit. Users grant ChampEdge limited permission to process, store and analyse this content as necessary to deliver authorised services and comply with law. This does not authorise unrestricted publication, personal data sales or general-purpose AI training. Users must have necessary permissions for content involving others. Our Privacy Policy governs personal information.",
   },
   {
-    title: "11. Subscriptions, Payments and Cancellation",
+    title: "11. Subscriptions, Payments and Service Delivery",
     content:
-      "For paid services, prices, applicable taxes, billing periods, entitlements, renewal and refund conditions will be disclosed before purchase. Recurring subscriptions require authorisation and compliance with applicable payment regulations. Users may cancel future renewals through the relevant subscription process or by contacting support. Refunds follow disclosed conditions and applicable law. Institutional contracts may have separate commercial terms. Statutory consumer rights remain unaffected.",
+      "The following policies apply to paid PeakFlow services for individual athletes, coaches, academies, clubs, institutions and other subscribing organisations. Statutory consumer rights remain unaffected.",
+  },
+  {
+    title: "11.1 Payment Policy",
+    content:
+      "Payments shall be made through authorised payment methods available on the platform.\n\nSubscription charges, applicable taxes and any additional charges shall be disclosed before payment confirmation.\n\nPayments are processed through authorised third-party payment service providers. ChampEdge does not directly store complete card details, UPI PINs or banking credentials.\n\nSubscription activation is subject to successful payment verification.\n\nCustomers may contact ChampEdge for assistance with failed transactions, duplicate payments or incorrect charges.",
+  },
+  {
+    title: "11.2 Subscription Policy",
+    content:
+      "PeakFlow offers subscription-based access to its digital services for individuals, academies, clubs, institutions and other organisations.\n\nSubscriptions may be offered on a monthly, annual or other mutually agreed basis.\n\nSubscription charges may vary depending on the selected package, number of athletes, features, duration and agreed commercial terms.\n\nAutomatic renewal shall apply only where the customer has authorised recurring payments in accordance with applicable payment regulations.\n\nCustomers shall be informed of applicable changes to subscription charges before renewal.\n\nPromotional, complimentary and trial subscriptions may be subject to additional terms communicated at enrolment.\n\nAccess to paid features may be restricted upon subscription expiry or non-payment.",
+  },
+  {
+    title: "11.3 Refund Policy",
+    content:
+      "Subscription payments are generally non-refundable once subscribed services have been activated and made available, except where otherwise required by applicable law or agreed contractual terms.\n\nRefunds may be applicable in cases of duplicate payments, incorrect charges, verified billing errors, failure to activate subscribed services or deficient service delivery.\n\nRefund requests shall be submitted to ChampEdge with relevant transaction details using the contact information provided in Section 18.\n\nApproved refunds will ordinarily be initiated within seven business days of approval through the original payment method.\n\nActual credit timelines may vary depending on the payment service provider, issuing bank and payment method.\n\nFailed transactions involving debited amounts shall be resolved in accordance with applicable banking and payment regulations.\n\nNothing in this policy restricts statutory consumer rights.",
+  },
+  {
+    title: "11.4 Cancellation Policy",
+    content:
+      "Customers may request subscription cancellation at any time through available subscription management facilities or by contacting ChampEdge.\n\nCancellation of a recurring subscription shall prevent subsequent renewal charges, subject to applicable payment processing requirements.\n\nCustomers will ordinarily retain access until the end of the current paid subscription period.\n\nCancellation does not automatically entitle customers to a refund for the remaining subscription period, except where required by applicable law or agreed contractual terms.\n\nAcademy, institutional and enterprise subscriptions may be governed by separately agreed commercial terms.\n\nNo additional cancellation fee shall be charged for standard individual subscriptions.",
+  },
+  {
+    title: "11.5 Service Delivery Policy",
+    content:
+      "PeakFlow is a digital software-as-a-service (SaaS) platform. No physical products are shipped or delivered as part of a standard software subscription.\n\nIndividual subscriptions will ordinarily be activated immediately following successful payment verification.\n\nAcademy, institutional and enterprise subscriptions may require account configuration, athlete enrolment and onboarding within the timelines communicated to the customer.\n\nCustomers shall receive access to the features and services included in their respective subscription packages.\n\nServices are delivered electronically through the PeakFlow web application and supported mobile applications, where available.\n\nCertain features may depend on compatible devices, internet connectivity, third-party integrations and applicable subscription entitlements.\n\nCustomers experiencing technical issues affecting service activation or delivery may contact ChampEdge for assistance.\n\nWhere subscribed services cannot be delivered as agreed, appropriate remedial action, including refunds where applicable, shall be provided.",
   },
   {
     title: "12. Service Availability and Updates",
@@ -111,7 +136,7 @@ export default function TermsAndConditions() {
                 and PeakFlow applications.
               </p>
               <p className="mt-3 text-sm text-slate-500">
-                Last updated: December 5, 2026
+                Last updated: December 7, 2026
               </p>
 
               <div className="mt-10 space-y-8 md:mt-12">
